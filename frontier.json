@@ -1,0 +1,12 @@
+{
+  "slug": "arlington-audit",
+  "nodeId": "arlington-audit",
+  "title": "Arlington spending audit",
+  "shortLabel": "Arlington audit",
+  "question": "Where does Arlington's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-arlington-audit",
+  "benchmarkToolsSha": null
+}
